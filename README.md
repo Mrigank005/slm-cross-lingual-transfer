@@ -1,4 +1,4 @@
-# Not Just Tokenization: Two Routes to Class Collapse in Zero-Shot Cross-Lingual Transfer
+# Two Failure Profiles in Zero-Shot Cross-Lingual Transfer of a Small Language Model
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](requirements-local.txt)
@@ -6,7 +6,7 @@
 
 Code, predictions and annotations for the paper
 
-> **Not Just Tokenization: Two Routes to Class Collapse in Zero-Shot Cross-Lingual Transfer**
+> **Two Failure Profiles in Zero-Shot Cross-Lingual Transfer of a Small Language Model**
 > Mrigank Singh (UPES Dehradun).
 > *2nd Workshop on BHASHA: Benchmarks, Harmonization, Annotation, and Standardization for Human-Centric AI in
 > Indian Languages*, co-located with ICON 2026, Guwahati, India.
@@ -106,8 +106,8 @@ for convenience; pseudonymisation in the source data is partial (see the paper's
 ## Citation
 
 ```bibtex
-@inproceedings{singh2026tokenization,
-  title     = {Not Just Tokenization: Two Routes to Class Collapse in Zero-Shot Cross-Lingual Transfer},
+@inproceedings{singh2026twofailure,
+  title     = {Two Failure Profiles in Zero-Shot Cross-Lingual Transfer of a Small Language Model},
   author    = {Singh, Mrigank},
   booktitle = {Proceedings of the 2nd Workshop on Benchmarks, Harmonization, Annotation, and Standardization
                for Human-Centric AI in Indian Languages (BHASHA 2026)},
